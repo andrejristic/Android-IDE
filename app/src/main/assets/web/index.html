@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Android IDE</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">Android IDE</span>
+    <nav class="tabs" role="tablist" aria-label="Panels">
+      <button role="tab" data-pane="editor" aria-selected="true">Code</button>
+      <button role="tab" data-pane="chat" aria-selected="false">Chat</button>
+      <button role="tab" data-pane="terminal" aria-selected="false">Terminal</button>
+    </nav>
+    <button id="toggle-terminal" class="ghost" title="Show / hide terminal">Terminal ▾</button>
+    <span id="status" class="status">Model: none</span>
+  </header>
+
+  <main class="workspace" id="workspace">
+    <section class="pane" id="pane-editor" data-pane="editor" aria-label="Code">
+      <div class="pane-title">Code</div>
+      <div class="pane-body">
+        <div class="placeholder">Editor comes in F2.</div>
+
+        <div class="card" id="diag">
+          <h2>F0 diagnostics</h2>
+          <dl>
+            <dt>App</dt><dd id="d-app">–</dd>
+            <dt>Device</dt><dd id="d-device">–</dd>
+            <dt>RAM (Android)</dt><dd id="d-ram">–</dd>
+            <dt>CPU</dt><dd id="d-cpu">–</dd>
+            <dt>llama-server</dt><dd id="d-llama">checking…</dd>
+            <dt>File access</dt>
+            <dd>
+              <span id="d-access">–</span>
+              <button id="btn-access" class="small" hidden>Grant "All files access"</button>
+            </dd>
+          </dl>
+          <h3>Storage volumes</h3>
+          <ul id="d-volumes" class="volumes"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pane" id="pane-chat" data-pane="chat" aria-label="Chat">
+      <div class="pane-title">Chat</div>
+      <div class="pane-body">
+        <div class="placeholder">Chat comes in F2 (model runtime in F1).</div>
+      </div>
+    </section>
+
+    <section class="pane terminal" id="pane-terminal" data-pane="terminal" aria-label="Terminal">
+      <div class="pane-title">Terminal</div>
+      <div class="pane-body">
+        <div class="placeholder">Terminal comes in F4.</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

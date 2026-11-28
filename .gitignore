@@ -1,0 +1,18 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+
+# llama.cpp binaries are fetched in CI by scripts/fetch-llama.sh
+app/src/main/jniLibs/
+app/src/main/assets/licenses/llama.cpp-LICENSE.txt
+
+# Secrets — never commit (public repo)
+*.jks
+*.keystore
+keystore.properties
+*.env
